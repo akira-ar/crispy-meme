@@ -1,0 +1,20 @@
+{
+  "name": "yukkuri-demo",
+  "version": "1.0.0",
+  "description": "ゆっくり解説動画デモ",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "render": "remotion render YukkuriVideo out/yukkuri-demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.291",
+    "remotion": "4.0.291",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
